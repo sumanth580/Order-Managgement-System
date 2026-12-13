@@ -1,4 +1,7 @@
 package com.ordermanagement.userservice.expection;
 
-public class UserNotFoundExpection {
+public class UserNotFoundException extends RuntimeException {
+    public UserNotFoundException(String message) {
+        super(message);
+    }
 }

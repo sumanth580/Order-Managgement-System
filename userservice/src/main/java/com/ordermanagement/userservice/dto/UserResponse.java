@@ -1,4 +1,9 @@
 package com.ordermanagement.userservice.dto;
 
-public class UserResponse {
+public record UserResponse (
+        Long id,
+        String name,
+        String email,
+        String phone
+){
 }
